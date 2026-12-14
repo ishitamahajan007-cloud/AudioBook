@@ -1,0 +1,8 @@
+{
+  "name": "Auralia — Personal Audiobook",
+  "description": "Private Google Drive audiobook player with byte-range streaming, lock-screen controls, and synchronized transcript reading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
